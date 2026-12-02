@@ -4,9 +4,9 @@ class User {
     this.lastName = lastName;
   }
 
-  get fullname() {
-    return `${firstName} ${lastName}`;
+  get fullName() {
+    return `${this.firstName} ${this.lastName}`;
   }
 }
 
-module.exports = User;
+export default User;
